@@ -1,0 +1,150 @@
+.dropdown-menu {
+  position: absolute;
+  bottom: 55px;
+  right: 45px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, .2), 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12);
+  z-index: 9999;
+  overflow: hidden;
+  animation: dropdownAppear 0.15s ease-out;
+  transform-origin: bottom right;
+}
+.dropdown-menu-slug{
+  bottom: -95px;
+  right: 20px;
+  transform-origin: top right;
+  z-index: 9999;
+}
+@keyframes dropdownAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.dropdown-option {
+  padding: 14px 20px;
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  font-size: 17px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  white-space: nowrap;
+  z-index: 9999;
+}
+
+.dropdown-option:hover {
+  background-color: rgba(0, 137, 123, 0.1);
+}
+
+.dropdown-option:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-settings-menu {
+  width: 220px;
+  position: absolute;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, .2), 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12);
+  z-index: 9999;
+  overflow: hidden;
+  animation: dropdownAppear 0.15s ease-out;
+  transform-origin: top right;
+}
+
+.dropdown-settings-option {
+  padding: 14px 20px;
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  font-size: 17px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  white-space: nowrap;
+}
+
+.dropdown-settings-option:hover {
+  background-color: rgba(0, 137, 123, 0.1);
+}
+
+.dropdown-settings-option:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+
+.dropdown-avatar-menu {
+  position: absolute;
+  bottom: -180px;
+  right: 40px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, .2), 0 6px 10px 0 rgba(0, 0, 0, .14), 0 1px 18px 0 rgba(0, 0, 0, .12);
+  z-index: 100;
+  overflow: hidden;
+  animation: dropdownAppear 0.15s ease-out;
+  transform-origin: top right;
+}
+
+.dropdown-avatar-labels{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  background-color: #f9fafb;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+.dropdown-avatar-labels-label-nickname {
+  font-weight: 600;
+  font-size: 16px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.dropdown-avatar-labels-label-role {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.dropdown-avatar-labels hr {
+  height: 1px;
+  background-color: #ccc;
+  border: none;
+  width: 80%;
+}
+
+.dropdown-avatar-option {
+  padding: 14px 20px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: none;
+  border: none;
+  font-size: 17px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  white-space: nowrap;
+}
+
+.dropdown-avatar-option:hover {
+  background-color: rgba(0, 137, 123, 0.1);
+}
+
+.dropdown-avatar-option:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}

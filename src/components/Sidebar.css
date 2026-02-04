@@ -1,0 +1,29 @@
+ul .submenu-list{
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease;
+}
+
+ul .submenu-list li {
+    padding: 5px 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+}
+
+.parent-list {
+    cursor: pointer;
+}
+
+.submenu-list.open {
+    max-height: 500px;
+}
+
+.sidebar ul li.active > a {
+    font-weight: bold;
+    color: #00c220;
+}
+
+.submenu-list li.active > a {
+    color: #00c220;
+    font-weight: bold;
+}

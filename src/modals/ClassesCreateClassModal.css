@@ -1,0 +1,366 @@
+.classes-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 10000;
+}
+
+.classes-modal-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.classes-modal-content {
+    background: #fff;
+    padding: 36px 32px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    transform: scale(0.95) translateY(-10px);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.classes-modal-content.show {
+    transform: scale(1) translateY(0);
+}
+
+.classes-modal-close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: none;
+    background: rgba(0, 0, 0, 0.05);
+    color: #555;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    z-index: 10;
+    z-index: 1;
+}
+
+.classes-modal-close-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+    color: #333;
+}
+
+.classes-create-class-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.input-with-hint {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.input-with-hint span {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+    padding: 0;
+    padding-left: 10px;
+}
+
+.classes-create-class-form h2 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #222;
+    text-align: center;
+}
+
+.classes-create-class-form input[type="text"], textarea {
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 2px solid #eaeaea;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.classes-create-class-form input[type="text"]:focus, textarea:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.15);
+    background-color: #fff;
+}
+
+.classes-modal-select {
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 2px solid #eaeaea;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #f9f9f9;
+}
+
+.classes-modal-select:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.15);
+    background-color: #fff;
+}
+
+.classes-create-class-form input[type="datetime-local"] {
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 2px solid #eaeaea;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #f9f9f9;
+    color: #333;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    position: relative;
+}
+
+.classes-create-class-form input[type="datetime-local"]:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.15);
+    background-color: #fff;
+}
+
+.classes-create-class-form input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(25%) sepia(79%) saturate(368%) hue-rotate(131deg) brightness(92%) contrast(87%);
+}
+
+.classes-create-class-form input[type="file"] {
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+
+.classes-create-class-form .input-with-hint input[type="file"] {
+    position: relative;
+    padding: 14px 16px;
+    border: 2px solid #eaeaea;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #f9f9f9;
+}
+
+.classes-create-class-form .input-with-hint input[type="file"]:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.15);
+    background-color: #fff;
+}
+
+.classes-create-class-form .input-with-hint input[type="file"]::file-selector-button {
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-right: 16px;
+    border: none;
+    background-color: #00897b;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.classes-create-class-form .input-with-hint input[type="file"]::file-selector-button:hover {
+    background-color: #00796b;
+}
+
+.classes-create-class-form button {
+    padding: 14px 20px;
+    font-size: 16px;
+    background-color: #00897b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 137, 123, 0.2);
+}
+
+.classes-create-class-form button:hover {
+    background-color: #00796b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 137, 123, 0.25);
+}
+
+.classes-create-class-form button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 137, 123, 0.2);
+}
+
+.student-submission-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.student-info {
+    flex-grow: 1;
+}
+
+.student-info h2 {
+    text-align: left !important;
+    margin: 0 !important;
+    font-size: 20px !important;
+}
+
+.student-nickname {
+    color: #00897b;
+    font-weight: 600;
+}
+
+.file-attachments-modal {
+    background-color: #f5f7f9;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.attachments-title-modal {
+    display: block;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+.attachments-list-modal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.file-attachment-modal {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    max-width: 100%;
+}
+
+.file-attachment-icon-modal {
+    margin-right: 8px;
+    color: #00897b;
+}
+
+.file-attachment-name-modal {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.rating-circles {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 4px;
+}
+
+.rating-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #f0f0f0;
+    color: #666;
+    border: 2px solid transparent;
+}
+
+.rating-circle:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.rating-circle.selected {
+    background-color: #00897b;
+    color: white;
+    border-color: #00897b;
+}
+
+.rating-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #00897b;
+    margin-left: 8px;
+}
+
+.rating-label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.grade-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.grade-input {
+    position: relative;
+}
+
+.grade-input::after {
+    content: "/ 10";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 14px;
+}
+
+.comment-section {
+    margin-bottom: 20px;
+}
+
+.comment-input {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.submit-icon {
+    font-size: 20px;
+}

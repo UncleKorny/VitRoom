@@ -1,0 +1,118 @@
+.classes-sidebar {
+  position: sticky;
+  top: 64px;
+  left: 0;
+  width: 260px;
+  background-color: #fafafa;
+  border-right: 1px solid #e0e0e0;
+  padding: 24px 12px;
+  height: calc(100vh - 64px);
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.classes-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.classes-sidebar li {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  color: #333;
+  font-size: 15px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  
+}
+
+.classes-sidebar span{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.classes-sidebar li:hover {
+  background-color: #e0f2f1;
+  color: #00897b;
+}
+
+.classes-sidebar .sub-title {
+  font-weight: 600;
+  margin-top: 18px;
+  color: #777;
+  cursor: default;
+}
+
+.classes-sidebar .collapsible-title {
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  padding-left: 0;
+  align-items: center;
+  color: #444;
+}
+
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+.arrow-icon.open {
+  transform: rotate(90deg);
+}
+
+.collapsible-title:hover .arrow-icon {
+  fill: #00897b;
+}
+
+.classes-sidebar .collapsible-title:hover {
+  background-color: #e0f2f1;
+  color: #00897b;
+}
+
+.classes-sidebar.closed {
+  transform: translateX(-100%);
+  position: absolute;
+  z-index: 5;
+  box-shadow: none;
+}
+
+.classes-sidebar.open {
+  transform: translateX(0);
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .classes-sidebar {
+    position: absolute;
+    z-index: 10;
+  }
+}
+
+.classes-sidebar .active-item {
+  background-color: rgba(0, 137, 123, 0.1);
+  color: #00897b;
+  font-weight: 500;
+}
+
+.classes-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #1967d2;
+  color: white;
+  line-height: 30px;
+  text-align: center;
+  font-size: 13px;
+  user-select: none;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
+  margin-right: 5px;
+  flex-shrink: 0;
+}

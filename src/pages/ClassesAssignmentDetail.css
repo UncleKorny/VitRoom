@@ -1,0 +1,416 @@
+.assignment-info-header-rightside {
+    display: flex;
+    position: absolute;
+    right: 24px;
+    top: 24px;
+}
+
+.settings-menu-assignment {
+    margin-left: 12px;
+    z-index: 1001;
+}
+
+.course-duration-span {
+    display: flex;
+    align-items: center;
+    margin-right: 8px;
+}
+
+.submissions-section {
+    margin-top: 32px;
+    position: relative;
+}
+
+.submissions-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-primary, #111827);
+    border-bottom: 2px solid var(--border-light, #e5e7eb);
+    padding-bottom: 12px;
+}
+
+.submissions-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.submission-item {
+    background-color: var(--background-card);
+    border-radius: var(--border-radius);
+    padding: 15px 8px 22px 18px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    border-left: 4px solid var(--primary-color);
+    cursor: pointer;
+    position: relative;
+}
+
+.submission-item:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+.submission-item::marker {
+    display: none;
+}
+
+.submission-span-mark {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    font-size: 14px;
+}
+
+.submission-span-date {
+    color: var(--text-tertiary, #6b7280);
+    font-size: 14px;
+    display: block;
+    font-weight: 400;
+}
+
+.submissions-count {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-secondary, #6b7280);
+    background-color: var(--background-badge, #f3f4f6);
+    padding: 4px 1px;
+    border-radius: 16px;
+}
+
+.submission-header {
+    display: flex;
+    flex-direction: column;
+}
+
+.submission-header strong {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary, #111827);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.submission-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    margin-top: 8px;
+}
+
+.submission-mark-badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.submission-mark-badge.graded {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 2px 4px rgba(var(--primary-color-rgb, 59, 130, 246), 0.3);
+}
+
+.submission-mark-badge.pending {
+    background-color: var(--background-badge, #f3f4f6);
+    color: var(--text-secondary, #6b7280);
+    border: 1px solid var(--border-light, #e5e7eb);
+}
+
+.student-submission-block {
+    background: #f4f6f8;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.submission-sumbit-form input[type="file"] {
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 2px solid #eaeaea;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #f9f9f9;
+}
+
+.submission-sumbit-form input[type="file"]:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.15);
+    background-color: #fff;
+}
+
+.submission-sumbit-form input[type="file"]::file-selector-button {
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-right: 16px;
+    border: none;
+    background-color: #00897b;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.submission-sumbit-form input[type="file"]::file-selector-button:hover {
+    background-color: #00796b;
+}
+
+
+.submitted-files {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.submitted-files h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.files-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.file-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.file-item:last-child {
+    border-bottom: none;
+}
+
+.file-item a {
+    color: #00897b;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.file-item a:hover {
+    color: #006c60;
+    text-decoration: underline;
+}
+
+.file-icon {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.file-name {
+    font-size: 0.95rem;
+}
+
+.submission-comment {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.submission-comment h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.submission-comment p {
+    margin: 0;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+.submission-feedback {
+    background: #f0f9f7;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #00897b;
+}
+
+.submission-feedback h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.submission-feedback p {
+    margin: 8px 0;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+.submission-feedback p strong {
+    font-weight: 600;
+    color: #111827;
+    margin-right: 6px;
+}
+
+.submission-feedback p:first-of-type {
+    font-size: 1.05rem;
+}
+
+.submission-feedback p:first-of-type strong {
+    color: #00897b;
+}
+
+.submission-actions {
+    margin-top: 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.file-upload-container {
+    position: relative;
+    margin: 16px 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.file-upload-container input[type="file"] {
+    position: absolute;
+    width: 0.1px;
+    height: 0.1px;
+    opacity: 0;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.file-upload-label {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #e5e7eb;
+    color: #374151;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.file-upload-label:hover {
+    background-color: #d1d5db;
+}
+
+.selected-file-name {
+    display: inline-block;
+    margin-left: 8px;
+    color: #4b5563;
+    font-size: 0.9rem;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.submission-button {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    background-color: #00897b;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 137, 123, 0.2);
+}
+
+.submission-button:hover {
+    background-color: #006c60;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 137, 123, 0.25);
+}
+
+.submission-button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 137, 123, 0.2);
+}
+
+.submit-button {
+    background-color: #00897b;
+    color: white;
+}
+
+.resubmit-form {
+    margin-top: 24px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.resubmit-form h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+
+input[type="file"] {
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background: #f9fafb;
+    width: 100%;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: transparent;
+}
+
+input[type="file"]:hover {
+    background: #f3f4f6;
+}
+
+@media (max-width: 640px) {
+    .submission-container {
+        padding: 16px;
+    }
+
+    .file-upload-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .selected-file-name {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+
+    .submission-actions {
+        justify-content: center;
+    }
+
+    .submissions-section {
+        padding: 16px;
+    }
+
+    .resubmit-form {
+        flex-direction: column;
+    }
+}
